@@ -47,6 +47,3 @@ try:
 
 except ValueError as err:
     print(f"✅ ÉXITO: Duplicado bloqueado -> {err}")
-
-
-
